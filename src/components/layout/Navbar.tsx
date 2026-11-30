@@ -12,6 +12,7 @@ export default function Navbar() {
   const isHome = pathname === '/';
 
   const navLinks = [
+    { label: 'Participants', href: '/participants' },
     { label: 'Journey', href: isHome ? '#journey' : '/#journey' },
     { label: 'Selection', href: isHome ? '#selection' : '/#selection' },
     { label: 'Curriculum', href: '/curriculum' },
@@ -27,13 +28,17 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop links */}
-        <ul className="hidden md:flex items-center gap-7 list-none p-0 m-0 text-[15px]">
+        <ul className="hidden md:flex items-center gap-6 list-none p-0 m-0 text-[15px]">
           {navLinks.map((link) => (
             <li key={link.label}>
               <Link
                 href={link.href}
                 className={`transition-colors duration-150 ${
-                  pathname === link.href ? 'text-text font-medium' : 'text-muted hover:text-text'
+                  pathname === link.href
+                    ? 'text-accent font-medium'
+                    : link.href === '/participants'
+                      ? 'text-text hover:text-accent font-medium'
+                      : 'text-muted hover:text-text'
                 }`}
               >
                 {link.label}

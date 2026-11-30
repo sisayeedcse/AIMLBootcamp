@@ -58,6 +58,45 @@ export default function Home() {
                 <span className="facts-caption">Shared with invited applicants</span>
               </div>
             </div>
+
+            {/* Cohort 2026 Participants Announcement Banner */}
+            <div
+              className="mt-8 bg-surface border border-accent/35 rounded-card p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 transition-colors hover:border-accent/60"
+              style={{
+                backgroundImage:
+                  'linear-gradient(90deg, rgba(249, 163, 24, 0.08) 0%, rgba(20, 23, 32, 0.4) 55%, rgba(20, 23, 32, 0) 100%)',
+                boxShadow: 'inset 0 1px 0 0 rgba(249, 163, 24, 0.16)',
+              }}
+            >
+              <div className="flex items-center gap-4 min-w-0">
+                <div className="relative w-14 h-14 sm:w-16 sm:h-16 rounded-[8px] overflow-hidden border border-line shrink-0 bg-[#090A0F]">
+                  <Image
+                    src="/participants/announcement-cover.webp"
+                    alt="IEEE CS AI/ML Bootcamp 2026 Participants Announcement"
+                    fill
+                    sizes="64px"
+                    className="object-cover"
+                  />
+                </div>
+                <div className="min-w-0">
+                  <span className="inline-block font-mono text-[11px] text-accent mb-1">
+                    PROUDLY ANNOUNCING · COHORT 2026
+                  </span>
+                  <h2 className="text-lg sm:text-xl font-bold text-text !mb-1">
+                    Meet our 48 selected participants
+                  </h2>
+                  <p className="text-muted text-sm leading-snug">
+                    Search the official 2026 roster, view all announcement posters, and download your Cohort 2026 seat card.
+                  </p>
+                </div>
+              </div>
+              <Link
+                href="/participants"
+                className="btn btn-primary text-sm !py-2.5 !px-5 whitespace-nowrap w-full sm:w-auto shrink-0"
+              >
+                View participants list →
+              </Link>
+            </div>
           </div>
         </header>
 
