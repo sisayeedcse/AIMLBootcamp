@@ -1,6 +1,5 @@
 import { ImageResponse } from 'next/og';
 
-export const runtime = 'edge';
 export const alt = 'IEEE CS AI/ML Bootcamp 2026';
 export const size = {
   width: 1200,
@@ -19,7 +18,7 @@ export default async function Image() {
           flexDirection: 'column',
           justifyContent: 'center',
           alignItems: 'flex-start',
-          backgroundColor: '#000000',
+          backgroundColor: '#090A0F',
           padding: '80px',
           fontFamily: 'sans-serif',
         }}
