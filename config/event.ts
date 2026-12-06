@@ -48,7 +48,11 @@ export const EVENT: EventConfig = {
   email: 'ieeecspusbc@gmail.com',
   phone: '01644238788',
   address: 'Academic Building #4, Premier University, Chattogram',
-  dates: null,
+  dates: {
+    start: '11 December 2026',
+    end: '18 December 2026',
+    display: 'Phase 1: 11 – 18 December 2026',
+  },
   fees: {
     ieeeMember: null,
     general: null,

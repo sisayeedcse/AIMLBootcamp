@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     template: `%s | ${EVENT.name}`,
   },
   description:
-    'A hands-on, beginner-friendly AI and machine learning bootcamp by the IEEE Computer Society Premier University Student Branch Chapter. 8 sessions, Python to deployment.',
+    'A hands-on, beginner-friendly AI and machine learning bootcamp by the IEEE Computer Society Premier University Student Branch Chapter. Phase 1 online foundations on Google Colab & Kaggle, followed by Phase 2 in-person practice.',
   keywords: [
     'IEEE CS AI/ML Bootcamp 2026',
     'IEEE Computer Society',
@@ -54,8 +54,8 @@ export const metadata: Metadata = {
     'Python',
     'Artificial Intelligence',
     'Chattogram',
-    'Scikit-learn',
-    'Streamlit',
+    'Google Colab',
+    'Kaggle',
   ],
   authors: [{ name: EVENT.organizer.name }],
   creator: EVENT.organizer.name,
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     siteName: EVENT.name,
     title: `${EVENT.name} | ${EVENT.organizer.university}`,
     description:
-      'A hands-on, beginner-friendly AI and machine learning bootcamp by the IEEE Computer Society Premier University Student Branch Chapter. 8 sessions, Python to deployment.',
+      'A hands-on, beginner-friendly AI and machine learning bootcamp by the IEEE Computer Society Premier University Student Branch Chapter. Phase 1 online foundations on Google Colab & Kaggle, followed by Phase 2 in-person practice.',
     images: [
       {
         url: '/opengraph-image',
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `${EVENT.name} | ${EVENT.organizer.university}`,
     description:
-      'A hands-on, beginner-friendly AI and machine learning bootcamp by the IEEE Computer Society Premier University Student Branch Chapter. 8 sessions, Python to deployment.',
+      'A hands-on, beginner-friendly AI and machine learning bootcamp by the IEEE Computer Society Premier University Student Branch Chapter. Phase 1 online foundations on Google Colab & Kaggle, followed by Phase 2 in-person practice.',
     images: ['/opengraph-image'],
   },
   robots: {

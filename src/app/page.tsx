@@ -7,6 +7,7 @@ import LearningCurveLine from '@/components/sections/LearningCurveLine';
 import CohortGallery from '@/components/sections/CohortGallery';
 import PressSection from '@/components/sections/PressSection';
 import EVENT from '@/config/event';
+import { PHASE_1_CURRICULUM, PHASE_2_CURRICULUM } from '@/config/curriculum';
 
 export default function Home() {
   return (
@@ -42,20 +43,20 @@ export default function Home() {
             {/* Facts row */}
             <div className="facts-row">
               <div className="facts-item">
-                <span className="facts-value">8 sessions</span>
-                <span className="facts-caption">Two phases</span>
+                <span className="facts-value">Two phases</span>
+                <span className="facts-caption">Phase 1 online · Phase 2 in person</span>
               </div>
               <div className="facts-item">
-                <span className="facts-value">6 weeks</span>
-                <span className="facts-caption">One session a week</span>
+                <span className="facts-value">Phase 1: 3 sessions</span>
+                <span className="facts-caption">3 hours each · 8:00 – 11:00 PM</span>
               </div>
               <div className="facts-item">
-                <span className="facts-value">Beginner-friendly</span>
-                <span className="facts-caption">No AI experience needed</span>
+                <span className="facts-value">Colab &amp; Kaggle</span>
+                <span className="facts-caption">Beginner-friendly · Online platform</span>
               </div>
               <div className="facts-item">
-                <span className="facts-value">Dates coming soon</span>
-                <span className="facts-caption">Shared with invited applicants</span>
+                <span className="facts-value">11 – 18 Dec 2026</span>
+                <span className="facts-caption">Phase 1 dates · Phase 2 coming soon</span>
               </div>
             </div>
 
@@ -113,28 +114,28 @@ export default function Home() {
             <ol className="steps-list p-0 m-0">
               <li className="step-card">
                 <span className="step-in">In [1]</span>
-                <h3>Python</h3>
-                <p>Variables, loops, functions, first programs.</p>
+                <h3>Foundations</h3>
+                <p>AI/ML landscape, core model concepts, and Python refresher.</p>
               </li>
               <li className="step-card">
                 <span className="step-in">In [2]</span>
-                <h3>Data</h3>
-                <p>NumPy, Pandas, cleaning, visualization.</p>
+                <h3>Data analysis</h3>
+                <p>Kaggle datasets, exploratory analysis, and cleaning messy data.</p>
               </li>
               <li className="step-card">
                 <span className="step-in">In [3]</span>
-                <h3>Machine learning</h3>
-                <p>Supervised and unsupervised learning with Scikit-learn.</p>
+                <h3>Pretrained models</h3>
+                <p>Running pretrained models on text, image, audio, and video.</p>
               </li>
               <li className="step-card">
                 <span className="step-in">In [4]</span>
-                <h3>Model development</h3>
-                <p>Train, test and read results.</p>
+                <h3>Applied mini-projects</h3>
+                <p>Framing real problems and building projects live with AI help.</p>
               </li>
               <li className="step-card">
                 <span className="step-in">In [5]</span>
-                <h3>Deployment</h3>
-                <p>Turn your model into an app with Streamlit and GitHub.</p>
+                <h3>Phase 2 practice</h3>
+                <p>In-person practical sessions — curriculum coming soon.</p>
               </li>
             </ol>
           </div>
@@ -180,76 +181,54 @@ export default function Home() {
         {/* CURRICULUM SNAPSHOT SECTION */}
         <section id="curriculum" aria-labelledby="curriculum-heading">
           <div className="wrap">
-            <h2 id="curriculum-heading">Eight sessions, two phases</h2>
+            <h2 id="curriculum-heading">Two phases: Online foundations &amp; in-person practice</h2>
             <p className="lead">
-              Phase 1 builds your foundation online. Phase 2 puts it to work on real machine learning problems in person.
+              Phase 1 covers the foundations of applied AI and machine learning online via Google Colab and Kaggle. Phase 2 continues in person — curriculum coming soon.
             </p>
 
             <div className="curriculum-phase">
-              <div className="phase-heading">
-                <h3 className="text-xl">Phase 1: Foundation</h3>
-                <span className="phase-meta">Online, 3 sessions</span>
+              <div className="phase-heading flex-wrap">
+                <h3 className="text-xl">{PHASE_1_CURRICULUM.title}</h3>
+                <span className="phase-meta">
+                  {PHASE_1_CURRICULUM.platform} · {PHASE_1_CURRICULUM.schedule}
+                </span>
               </div>
               <div className="session-grid">
-                <article className="session-card">
-                  <span className="session-tag">Session 1</span>
-                  <h3>Introduction to Python</h3>
-                  <p>Variables, data types, conditions, loops, functions.</p>
-                </article>
-                <article className="session-card">
-                  <span className="session-tag">Session 2</span>
-                  <h3>Python for data handling</h3>
-                  <p>Data structures, NumPy, Pandas, file handling.</p>
-                </article>
-                <article className="session-card">
-                  <span className="session-tag">Session 3</span>
-                  <h3>Data analysis and visualization</h3>
-                  <p>Cleaning, exploratory analysis, charts, dataset preparation.</p>
-                </article>
+                {PHASE_1_CURRICULUM.sessions.map((sess) => (
+                  <article key={sess.tag} className="session-card">
+                    <span className="session-tag">
+                      {sess.tag} · {sess.shortDate}
+                    </span>
+                    <h3>{sess.title}</h3>
+                    <p>{sess.summary}</p>
+                  </article>
+                ))}
               </div>
             </div>
 
             <div className="curriculum-phase">
-              <div className="phase-heading">
-                <h3 className="text-xl">Phase 2: Practical</h3>
-                <span className="phase-meta">In person, 5 sessions</span>
+              <div className="phase-heading flex-wrap">
+                <h3 className="text-xl">{PHASE_2_CURRICULUM.title}</h3>
+                <span className="phase-meta">
+                  {PHASE_2_CURRICULUM.mode} · {PHASE_2_CURRICULUM.status}
+                </span>
               </div>
-              <div className="session-grid">
-                <article className="session-card">
-                  <span className="session-tag">Session 4</span>
-                  <h3>Introduction to AI and ML</h3>
-                  <p>Supervised and unsupervised learning, classification, regression.</p>
-                </article>
-                <article className="session-card">
-                  <span className="session-tag">Session 5</span>
-                  <h3>Machine learning fundamentals</h3>
-                  <p>Preprocessing, train and test sets, features, Scikit-learn.</p>
-                </article>
-                <article className="session-card">
-                  <span className="session-tag">Session 6</span>
-                  <h3>Practical ML project</h3>
-                  <p>Choose a problem, build a model, evaluate it.</p>
-                </article>
-                <article className="session-card">
-                  <span className="session-tag">Session 7</span>
-                  <h3>Deployment</h3>
-                  <p>Save your model, build a Streamlit app, publish on GitHub.</p>
-                </article>
-                <article className="session-card">
-                  <span className="session-tag">Session 8</span>
-                  <h3>Final project showcase</h3>
-                  <p>Live demos, feedback, and certificate distribution.</p>
-                </article>
+              <div className="session-card flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <span className="session-tag">Coming Soon</span>
+                  <h3>Phase 2 curriculum coming soon</h3>
+                  <p className="max-w-[60ch]">{PHASE_2_CURRICULUM.description}</p>
+                </div>
               </div>
             </div>
 
             <p className="text-muted text-[15px] mb-6">
-              Tools: Python, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook, Git, GitHub, Streamlit.
+              Phase 1 platform &amp; focus: Google Colab, Kaggle, Python, Exploratory Data Analysis, and Pretrained AI Models (Text, Image, Audio &amp; Video).
             </p>
 
             <div>
               <Link className="btn btn-secondary text-sm !py-2.5 !px-5" href="/curriculum">
-                See the full syllabus →
+                See full Phase 1 schedule →
               </Link>
             </div>
           </div>

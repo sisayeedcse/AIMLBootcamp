@@ -83,16 +83,16 @@ export default function ParticipantsPage() {
                 <span className="facts-caption">Official Cohort 2026 roster</span>
               </div>
               <div className="facts-item">
-                <span className="facts-value">8 sessions</span>
-                <span className="facts-caption">Online foundation + in-person labs</span>
+                <span className="facts-value">Phase 1: 3 sessions</span>
+                <span className="facts-caption">Dec 11, 14 &amp; 18 · 8:00 – 11:00 PM</span>
               </div>
               <div className="facts-item">
-                <span className="facts-value">6 weeks</span>
-                <span className="facts-caption">One hands-on session a week</span>
+                <span className="facts-value">Colab &amp; Kaggle</span>
+                <span className="facts-caption">Online Phase 1 platform</span>
               </div>
               <div className="facts-item">
-                <span className="facts-value">Learn · Build · Innovate</span>
-                <span className="facts-caption">From Python to a deployed ML app</span>
+                <span className="facts-value">Phase 2: Coming soon</span>
+                <span className="facts-caption">In-person practical curriculum TBA</span>
               </div>
             </div>
           </div>
@@ -126,9 +126,9 @@ export default function ParticipantsPage() {
               </li>
               <li className="step-card">
                 <span className="step-in">In [2]</span>
-                <h3>Preview the syllabus</h3>
+                <h3>Preview Phase 1 schedule</h3>
                 <p>
-                  Review the 8-session roadmap covering Python, NumPy, Pandas, Scikit-learn, GitHub, and Streamlit deployment.
+                  Review the 3 online sessions (Dec 11, 14 &amp; 18, 8:00 – 11:00 PM) on Google Colab and Kaggle. Phase 2 curriculum is coming soon.
                 </p>
               </li>
               <li className="step-card">

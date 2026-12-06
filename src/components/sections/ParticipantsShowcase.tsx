@@ -137,7 +137,7 @@ function drawParticipantCardPng(participant: Participant): string | null {
   ctx.font = '500 15px "IBM Plex Mono", ui-monospace, monospace';
   ctx.fillText(`In [${participant.seat}]:`, 98, 466);
   ctx.fillStyle = '#E5E7EB';
-  ctx.fillText('bootcamp.enroll(cohort="2026", status="CONFIRMED")  # 8 sessions · 6 weeks', 186, 466);
+  ctx.fillText('bootcamp.enroll(cohort="2026", status="CONFIRMED")  # Phase 1: Dec 11–18 · Online', 186, 466);
 
   // Footer divider and organizer credit
   ctx.strokeStyle = '#222634';
