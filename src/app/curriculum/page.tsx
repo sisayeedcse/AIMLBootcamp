@@ -3,101 +3,13 @@ import Link from 'next/link';
 import Image from 'next/image';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
+import { PHASE_1_CURRICULUM, PHASE_2_CURRICULUM } from '@/config/curriculum';
 
 export const metadata: Metadata = {
   title: 'Curriculum',
   description:
-    'Comprehensive syllabus for IEEE CS AI/ML Bootcamp 2026. 8 sessions across two phases, taking you from Python foundations to a deployed machine learning application.',
+    'Official Phase 1 online curriculum for IEEE CS AI/ML Bootcamp 2026: 3 three-hour sessions (Dec 11, 14 & 18, 2026) on Google Colab & Kaggle. Phase 2 practical curriculum coming soon.',
 };
-
-const PHASE_1_SESSIONS = [
-  {
-    tag: 'Session 1',
-    title: 'Introduction to Python',
-    topics: [
-      'Python fundamentals',
-      'Variables and data types',
-      'Conditional statements and loops',
-      'Functions and programming exercises',
-    ],
-  },
-  {
-    tag: 'Session 2',
-    title: 'Python for data handling',
-    topics: [
-      'Data structures',
-      'NumPy',
-      'Pandas',
-      'File handling',
-      'Data manipulation',
-    ],
-  },
-  {
-    tag: 'Session 3',
-    title: 'Data analysis and visualization',
-    topics: [
-      'Data cleaning',
-      'Exploratory data analysis',
-      'Data visualization',
-      'Dataset preparation',
-    ],
-  },
-];
-
-const PHASE_2_SESSIONS = [
-  {
-    tag: 'Session 4',
-    title: 'Introduction to AI and ML',
-    topics: [
-      'AI, ML and deep learning',
-      'Supervised and unsupervised learning',
-      'Classification and regression',
-      'Real-world applications',
-    ],
-  },
-  {
-    tag: 'Session 5',
-    title: 'Machine learning fundamentals',
-    topics: [
-      'Data preprocessing',
-      'Training and testing datasets',
-      'Feature selection',
-      'Scikit-learn',
-      'Model training',
-    ],
-  },
-  {
-    tag: 'Session 6',
-    title: 'Practical machine learning project',
-    topics: [
-      'Problem identification',
-      'Dataset selection',
-      'Model development',
-      'Evaluation and performance analysis',
-    ],
-  },
-  {
-    tag: 'Session 7',
-    title: 'Model deployment and application development',
-    topics: [
-      'Model saving',
-      'Streamlit',
-      'Application development',
-      'GitHub',
-      'Deployment fundamentals',
-    ],
-  },
-  {
-    tag: 'Session 8',
-    title: 'Final project showcase',
-    topics: [
-      'Project presentation',
-      'Live demonstrations',
-      'Technical evaluation',
-      'Mentorship and feedback',
-    ],
-  },
-];
 
 export default function CurriculumPage() {
   return (
@@ -107,90 +19,188 @@ export default function CurriculumPage() {
       <main id="main-content" className="w-full py-16">
         <div className="wrap">
           {/* Header */}
-          <div className="max-w-[700px] mb-12">
-            <span className="status-chip mb-4">Curriculum</span>
+          <div className="max-w-[760px] mb-10">
+            <span className="status-chip mb-4">{PHASE_1_CURRICULUM.eyebrow}</span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold my-4">
-              Eight sessions, two phases
+              Two phases, hands-on from day one
             </h1>
             <p className="text-muted text-lg leading-relaxed">
-              Every session is hands-on. You begin with core Python foundations online, then move into in-person practical sessions to develop, evaluate and deploy a real machine learning application.
+              Phase 1 builds your foundations of applied AI and machine learning online through three guided evening sessions on Google Colab and Kaggle. Phase 2 continues in person — detailed curriculum coming soon.
             </p>
           </div>
 
-          {/* Phase 1 */}
-          <div className="mb-14">
-            <div className="border-b border-line pb-4 mb-6">
-              <h2 className="text-2xl font-bold">Phase 1: Foundation</h2>
-              <p className="text-muted text-sm">Online · 3 sessions</p>
+          {/* Phase 1 Summary Box (mirrors official PDF schedule box) */}
+          <div
+            className="bg-surface border border-accent/35 rounded-card p-5 sm:p-6 mb-12 grid grid-cols-1 sm:grid-cols-3 gap-5"
+            style={{
+              backgroundImage:
+                'linear-gradient(135deg, rgba(249, 163, 24, 0.08) 0%, rgba(20, 23, 32, 0.2) 60%, transparent 100%)',
+              boxShadow: 'inset 0 1px 0 0 rgba(249, 163, 24, 0.16)',
+            }}
+          >
+            <div>
+              <span className="block font-mono text-[11px] uppercase tracking-wider text-accent mb-1">
+                Schedule
+              </span>
+              <p className="text-sm sm:text-[15px] font-medium text-text leading-snug">
+                {PHASE_1_CURRICULUM.schedule}
+              </p>
+            </div>
+            <div className="sm:border-l sm:border-line sm:pl-5">
+              <span className="block font-mono text-[11px] uppercase tracking-wider text-accent mb-1">
+                Platform
+              </span>
+              <p className="text-sm sm:text-[15px] font-medium text-text leading-snug">
+                {PHASE_1_CURRICULUM.platform}
+              </p>
+            </div>
+            <div className="sm:border-l sm:border-line sm:pl-5">
+              <span className="block font-mono text-[11px] uppercase tracking-wider text-accent mb-1">
+                Phase 1 Dates
+              </span>
+              <p className="text-sm sm:text-[15px] font-medium text-text leading-snug">
+                11, 14 &amp; 18 December 2026
+              </p>
+            </div>
+          </div>
+
+          {/* PHASE 1: ONLINE SESSIONS */}
+          <div className="mb-16">
+            <div className="border-b border-line pb-4 mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+              <div>
+                <h2 className="text-2xl font-bold mb-1">
+                  {PHASE_1_CURRICULUM.title}
+                </h2>
+                <p className="text-muted text-sm">
+                  {PHASE_1_CURRICULUM.platform} · 3 sessions · 8:00 PM – 11:00 PM
+                </p>
+              </div>
+              <span className="font-mono text-xs text-accent">
+                {PHASE_1_CURRICULUM.dateRange}
+              </span>
             </div>
 
-            <div className="space-y-4">
-              {PHASE_1_SESSIONS.map((sess, idx) => (
+            <div className="space-y-5">
+              {PHASE_1_CURRICULUM.sessions.map((sess, idx) => (
                 <details
                   key={sess.tag}
                   open={idx === 0}
-                  className="bg-surface border border-line rounded-card p-5 transition-colors hover:border-accent/40"
+                  className="bg-surface border border-line rounded-card p-5 sm:p-6 transition-colors hover:border-accent/40"
+                  style={{
+                    backgroundImage:
+                      'linear-gradient(180deg, rgba(255, 255, 255, 0.02) 0%, rgba(255, 255, 255, 0) 100%)',
+                    boxShadow: 'inset 0 1px 0 0 rgba(255, 255, 255, 0.04)',
+                  }}
                 >
-                  <summary className="text-lg font-semibold cursor-pointer">
-                    <span className="flex items-center gap-3">
-                      <span className="font-mono text-xs text-accent">{sess.tag}</span>
-                      <span>{sess.title}</span>
+                  <summary className="cursor-pointer">
+                    <span className="flex flex-col gap-1.5 text-left pr-3">
+                      <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                        <span className="font-mono text-xs text-accent font-medium">
+                          {sess.tag}
+                        </span>
+                        <span className="font-mono text-xs text-muted">
+                          {sess.date} · {sess.time}
+                        </span>
+                      </span>
+                      <span className="text-lg sm:text-xl font-semibold text-text">
+                        {sess.title}
+                      </span>
                     </span>
                   </summary>
 
-                  <div className="mt-4 pt-4 border-t border-line">
-                    <h3 className="text-xs uppercase font-mono tracking-wider text-muted mb-3">
-                      Topics covered
-                    </h3>
-                    <ul className="space-y-2 list-none p-0 m-0">
-                      {sess.topics.map((t) => (
-                        <li key={t} className="text-sm text-text flex items-start gap-2">
-                          <span className="text-accent">•</span>
-                          <span>{t}</span>
-                        </li>
+                  {/* Structured Schedule Breakdown */}
+                  <div className="mt-5 pt-5 border-t border-line">
+                    {/* Desktop Table Header */}
+                    <div
+                      className="hidden md:grid grid-cols-[150px_240px_1fr] gap-4 px-4 py-2.5 rounded-t-[8px] bg-[#090A0F]/80 border border-line text-[11px] font-mono uppercase tracking-wider text-muted"
+                      aria-hidden="true"
+                    >
+                      <span>Time</span>
+                      <span>Segment</span>
+                      <span>Content</span>
+                    </div>
+
+                    <div className="border border-line md:border-t-0 rounded-[8px] md:rounded-t-none overflow-hidden divide-y divide-line">
+                      {sess.segments.map((row) => (
+                        <div
+                          key={`${sess.number}-${row.time}`}
+                          className={`grid grid-cols-1 md:grid-cols-[150px_240px_1fr] gap-1.5 md:gap-4 px-4 py-3.5 text-sm ${
+                            row.isBreak
+                              ? 'bg-accent/10 text-accent'
+                              : 'bg-[#090A0F]/30 text-text'
+                          }`}
+                        >
+                          <div
+                            className={`font-mono text-xs md:text-[13px] shrink-0 ${
+                              row.isBreak ? 'text-accent font-medium' : 'text-accent'
+                            }`}
+                          >
+                            {row.time}
+                          </div>
+                          <div
+                            className={`font-semibold leading-snug ${
+                              row.isBreak ? 'text-accent italic' : 'text-text'
+                            }`}
+                          >
+                            {row.segment}
+                          </div>
+                          <div
+                            className={`text-sm leading-relaxed ${
+                              row.isBreak ? 'text-accent/70' : 'text-muted'
+                            }`}
+                          >
+                            {row.content}
+                          </div>
+                        </div>
                       ))}
-                    </ul>
+                    </div>
                   </div>
                 </details>
               ))}
             </div>
           </div>
 
-          {/* Phase 2 */}
-          <div className="mb-14">
-            <div className="border-b border-line pb-4 mb-6">
-              <h2 className="text-2xl font-bold">Phase 2: Practical</h2>
-              <p className="text-muted text-sm">In person · 5 sessions</p>
+          {/* PHASE 2: CURRICULUM COMING SOON */}
+          <div className="mb-16">
+            <div className="border-b border-line pb-4 mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+              <div>
+                <h2 className="text-2xl font-bold mb-1">
+                  {PHASE_2_CURRICULUM.title}
+                </h2>
+                <p className="text-muted text-sm">{PHASE_2_CURRICULUM.mode}</p>
+              </div>
+              <span className="font-mono text-xs text-accent">
+                {PHASE_2_CURRICULUM.status}
+              </span>
             </div>
 
-            <div className="space-y-4">
-              {PHASE_2_SESSIONS.map((sess) => (
-                <details
-                  key={sess.tag}
-                  className="bg-surface border border-line rounded-card p-5 transition-colors hover:border-accent/40"
+            <div
+              className="bg-surface border border-line rounded-card p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6"
+              style={{
+                backgroundImage:
+                  'linear-gradient(135deg, rgba(249, 163, 24, 0.05) 0%, rgba(20, 23, 32, 0.4) 50%, rgba(20, 23, 32, 0) 100%)',
+                boxShadow: 'inset 0 1px 0 0 rgba(255, 255, 255, 0.05)',
+              }}
+            >
+              <div className="max-w-[640px]">
+                <span className="inline-flex items-center font-mono text-xs text-accent bg-accent/10 border border-accent/35 px-3 py-1 rounded-chip mb-4">
+                  Coming Soon
+                </span>
+                <h3 className="text-xl font-bold text-text mb-2">
+                  Phase 2 curriculum coming soon
+                </h3>
+                <p className="text-muted text-sm sm:text-base leading-relaxed">
+                  {PHASE_2_CURRICULUM.description}
+                </p>
+              </div>
+              <div className="shrink-0">
+                <Link
+                  href="/participants"
+                  className="btn btn-secondary text-sm !py-2.5 !px-5 whitespace-nowrap"
                 >
-                  <summary className="text-lg font-semibold cursor-pointer">
-                    <span className="flex items-center gap-3">
-                      <span className="font-mono text-xs text-accent">{sess.tag}</span>
-                      <span>{sess.title}</span>
-                    </span>
-                  </summary>
-
-                  <div className="mt-4 pt-4 border-t border-line">
-                    <h3 className="text-xs uppercase font-mono tracking-wider text-muted mb-3">
-                      Topics covered
-                    </h3>
-                    <ul className="space-y-2 list-none p-0 m-0">
-                      {sess.topics.map((t) => (
-                        <li key={t} className="text-sm text-text flex items-start gap-2">
-                          <span className="text-accent">•</span>
-                          <span>{t}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </details>
-              ))}
+                  Meet Cohort 2026 →
+                </Link>
+              </div>
             </div>
           </div>
 
@@ -220,10 +230,10 @@ export default function CurriculumPage() {
                 </div>
                 <div className="p-4 border-t border-line">
                   <h3 className="text-sm font-semibold text-text mb-1">
-                    Whiteboard & Code Walkthroughs
+                    Whiteboard &amp; Code Walkthroughs
                   </h3>
                   <p className="text-xs text-muted leading-relaxed">
-                    Deconstructing complex supervised and unsupervised learning algorithms before writing implementation code.
+                    Deconstructing core concepts and datasets before building and running practical models live.
                   </p>
                 </div>
               </div>
@@ -244,7 +254,7 @@ export default function CurriculumPage() {
                     Workstation Lab Sessions
                   </h3>
                   <p className="text-xs text-muted leading-relaxed">
-                    Configuring Jupyter notebooks, importing scientific libraries, and debugging real machine learning pipelines.
+                    Working directly with notebooks, Kaggle datasets, and applied AI mini-projects alongside mentors.
                   </p>
                 </div>
               </div>
@@ -253,16 +263,23 @@ export default function CurriculumPage() {
 
           {/* Footnote */}
           <p className="text-muted text-sm mb-12">
-            Format, venue and dates are confirmed in your invitation.
+            Phase 1 sessions run online on Google Colab / Kaggle from 8:00 PM to 11:00 PM. Phase 2 in-person curriculum and venue details will be announced soon.
           </p>
 
           {/* Final CTA */}
           <div className="final-cta border-t border-line pt-12">
-            <h2>Ready to build your first AI project?</h2>
-            <p>Apply for your eligibility and we will get back to you by email.</p>
-            <Link className="btn btn-primary" href="/apply">
-              Apply for your eligibility
-            </Link>
+            <h2>Ready to start your AI/ML journey?</h2>
+            <p>
+              Explore the 48 selected builders of Cohort 2026 or check the application page for details.
+            </p>
+            <div className="flex items-center justify-center gap-3.5 flex-wrap">
+              <Link className="btn btn-primary" href="/participants">
+                Meet Cohort 2026
+              </Link>
+              <Link className="btn btn-secondary" href="/apply">
+                Application details
+              </Link>
+            </div>
           </div>
         </div>
       </main>
