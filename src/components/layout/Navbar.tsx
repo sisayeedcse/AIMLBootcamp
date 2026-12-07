@@ -13,9 +13,9 @@ export default function Navbar() {
 
   const navLinks = [
     { label: 'Participants', href: '/participants' },
-    { label: 'Journey', href: isHome ? '#journey' : '/#journey' },
-    { label: 'Selection', href: isHome ? '#selection' : '/#selection' },
     { label: 'Curriculum', href: '/curriculum' },
+    { label: 'Instructors', href: isHome ? '#instructors' : '/#instructors' },
+    { label: 'Journey', href: isHome ? '#journey' : '/#journey' },
     { label: 'Fees', href: isHome ? '#fees' : '/#fees' },
     { label: 'FAQ', href: '/faq' },
   ];
