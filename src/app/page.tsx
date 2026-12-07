@@ -7,6 +7,7 @@ import LearningCurveLine from '@/components/sections/LearningCurveLine';
 import CohortGallery from '@/components/sections/CohortGallery';
 import PressSection from '@/components/sections/PressSection';
 import KnowledgePartnerSection from '@/components/sections/KnowledgePartnerSection';
+import InstructorsSection from '@/components/sections/InstructorsSection';
 import EVENT from '@/config/event';
 import { PHASE_1_CURRICULUM, PHASE_2_CURRICULUM } from '@/config/curriculum';
 
@@ -234,6 +235,9 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        {/* INSTRUCTORS SECTION */}
+        <InstructorsSection />
 
         {/* WHERE WE STARTED: BOOTCAMP 2025 */}
         <section id="past" aria-labelledby="past-heading">

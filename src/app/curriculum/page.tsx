@@ -5,6 +5,7 @@ import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import EVENT from '@/config/event';
 import { PHASE_1_CURRICULUM, PHASE_2_CURRICULUM } from '@/config/curriculum';
+import { INSTRUCTORS_2026 } from '@/config/instructors';
 
 export const metadata: Metadata = {
   title: 'Curriculum',
@@ -13,6 +14,13 @@ export const metadata: Metadata = {
 };
 
 export default function CurriculumPage() {
+  const phase1Instructors = INSTRUCTORS_2026.filter(
+    (inst) => inst.phaseCode === 'Phase 01'
+  );
+  const phase2Instructors = INSTRUCTORS_2026.filter(
+    (inst) => inst.phaseCode === 'Phase 02'
+  );
+
   return (
     <>
       <Navbar />
@@ -79,6 +87,45 @@ export default function CurriculumPage() {
               <span className="font-mono text-xs text-accent">
                 {PHASE_1_CURRICULUM.dateRange}
               </span>
+            </div>
+
+            {/* Phase 1 Instructor Card */}
+            <div className="mb-6 grid grid-cols-1 gap-4">
+              {phase1Instructors.map((inst) => (
+                <div
+                  key={inst.id}
+                  className="bg-surface border border-line rounded-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+                >
+                  <div className="flex items-center gap-4 min-w-0">
+                    <div className="relative w-16 h-16 rounded-[10px] overflow-hidden border border-line shrink-0 bg-[#090A0F]">
+                      <Image
+                        src={inst.posterSrc}
+                        alt={inst.alt}
+                        fill
+                        sizes="64px"
+                        className="object-cover"
+                      />
+                    </div>
+                    <div className="min-w-0">
+                      <span className="block font-mono text-[11px] text-accent mb-0.5">
+                        Phase 01 Instructor · {inst.mode}
+                      </span>
+                      <h3 className="text-base sm:text-lg font-bold text-text !mb-0.5">
+                        {inst.name}
+                      </h3>
+                      <p className="text-xs sm:text-sm text-muted">
+                        {inst.primaryRole} · {inst.secondaryRole}
+                      </p>
+                    </div>
+                  </div>
+                  <Link
+                    href="/#instructors"
+                    className="btn btn-secondary text-xs !py-2 !px-4 whitespace-nowrap shrink-0"
+                  >
+                    View poster →
+                  </Link>
+                </div>
+              ))}
             </div>
 
             <div className="space-y-5">
@@ -202,6 +249,37 @@ export default function CurriculumPage() {
                   Meet Cohort 2026 →
                 </Link>
               </div>
+            </div>
+
+            {/* Phase 2 Instructors Grid */}
+            <div className="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4">
+              {phase2Instructors.map((inst) => (
+                <div
+                  key={inst.id}
+                  className="bg-surface border border-line rounded-card p-4 sm:p-5 flex items-center gap-4"
+                >
+                  <div className="relative w-16 h-16 rounded-[10px] overflow-hidden border border-line shrink-0 bg-[#090A0F]">
+                    <Image
+                      src={inst.posterSrc}
+                      alt={inst.alt}
+                      fill
+                      sizes="64px"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div className="min-w-0">
+                    <span className="block font-mono text-[11px] text-accent mb-0.5">
+                      Phase 02 Instructor · {inst.mode}
+                    </span>
+                    <h3 className="text-base font-bold text-text !mb-0.5">
+                      {inst.name}
+                    </h3>
+                    <p className="text-xs text-muted leading-snug">
+                      {inst.primaryRole} · {inst.secondaryRole}
+                    </p>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
 
