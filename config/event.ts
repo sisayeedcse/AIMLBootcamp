@@ -33,6 +33,13 @@ export interface EventConfig {
     sessions: number;
     members: number;
   };
+  knowledgePartner: {
+    name: string;
+    role: string;
+    tagline: string;
+    logoSrc: string;
+    posterSrc: string;
+  };
 }
 
 export const EVENT: EventConfig = {
@@ -69,6 +76,14 @@ export const EVENT: EventConfig = {
     participants: 65,
     sessions: 5,
     members: 40,
+  },
+  knowledgePartner: {
+    name: "Scholar's Lab",
+    role: 'Knowledge Partner',
+    tagline:
+      'Empowering future innovators — together, shaping the next generation of AI & ML pioneers.',
+    logoSrc: '/partners/scholars-lab-logo.png',
+    posterSrc: '/partners/scholars-lab-announcement.webp',
   },
 };
 
