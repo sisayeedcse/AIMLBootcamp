@@ -197,6 +197,38 @@ export default function ParticipantsPage() {
                 />
               </div>
             </div>
+
+            {/* Knowledge Partner Strip */}
+            <div className="mt-8 bg-surface border border-line rounded-card p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-6">
+              <div className="flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
+                <div className="bg-[#F8F7F3] rounded-[10px] px-5 py-3 flex items-center justify-center shrink-0 border border-black/10">
+                  <Image
+                    src={EVENT.knowledgePartner.logoSrc}
+                    alt={`${EVENT.knowledgePartner.name} — Official ${EVENT.knowledgePartner.role}`}
+                    width={636}
+                    height={424}
+                    className="h-[54px] w-auto object-contain block"
+                  />
+                </div>
+                <div>
+                  <span className="inline-block font-mono text-xs text-accent mb-1">
+                    Official {EVENT.knowledgePartner.role}
+                  </span>
+                  <h3 className="text-lg font-bold text-text mb-0.5">
+                    {EVENT.knowledgePartner.name}
+                  </h3>
+                  <p className="text-muted text-sm">
+                    {EVENT.knowledgePartner.tagline}
+                  </p>
+                </div>
+              </div>
+              <Link
+                href="/#knowledge-partner"
+                className="btn btn-secondary text-xs !py-2 !px-4 whitespace-nowrap shrink-0"
+              >
+                View announcement →
+              </Link>
+            </div>
           </div>
         </section>
       </main>

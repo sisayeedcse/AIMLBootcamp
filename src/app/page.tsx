@@ -6,6 +6,7 @@ import HeroNotebookCell from '@/components/sections/HeroNotebookCell';
 import LearningCurveLine from '@/components/sections/LearningCurveLine';
 import CohortGallery from '@/components/sections/CohortGallery';
 import PressSection from '@/components/sections/PressSection';
+import KnowledgePartnerSection from '@/components/sections/KnowledgePartnerSection';
 import EVENT from '@/config/event';
 import { PHASE_1_CURRICULUM, PHASE_2_CURRICULUM } from '@/config/curriculum';
 
@@ -332,6 +333,9 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        {/* KNOWLEDGE PARTNER SECTION */}
+        <KnowledgePartnerSection />
 
         {/* FAQ SECTION */}
         <section id="faq" aria-labelledby="faq-heading">

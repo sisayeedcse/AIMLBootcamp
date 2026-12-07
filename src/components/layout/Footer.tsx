@@ -9,8 +9,12 @@ export default function Footer() {
             <div className="font-display font-semibold text-text text-base mb-2">
               {EVENT.name}
             </div>
-            <p className="text-muted text-sm max-w-[45ch] mb-4">
+            <p className="text-muted text-sm max-w-[45ch] mb-1">
               Organized by {EVENT.organizer.name}
+            </p>
+            <p className="text-muted text-sm max-w-[45ch] mb-4">
+              <span className="text-text">{EVENT.knowledgePartner.role}:</span>{' '}
+              {EVENT.knowledgePartner.name}
             </p>
             <div className="text-sm text-muted space-y-1">
               <div>
