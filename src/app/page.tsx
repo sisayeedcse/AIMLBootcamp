@@ -272,20 +272,20 @@ export default function Home() {
         {/* FEES SECTION */}
         <section id="fees" aria-labelledby="fees-heading">
           <div className="wrap">
-            <h2 id="fees-heading">Fees will be announced soon</h2>
+            <h2 id="fees-heading">Registration fees</h2>
             <p className="lead">
-              We will share the fee with invited applicants.
+              Fee details and payment instructions are shared with selected applicants by email.
             </p>
 
             <div className="fees-grid">
               <div className="fee-card">
-                <h3>IEEE members</h3>
-                <div className="fee-tba">To be announced</div>
+                <h3>IEEE Members</h3>
+                <div className="fee-tba">{EVENT.fees.ieeeMember ?? 'To be announced'}</div>
                 <p className="text-muted text-sm">For IEEE and IEEE Computer Society members.</p>
               </div>
               <div className="fee-card">
-                <h3>General students</h3>
-                <div className="fee-tba">To be announced</div>
+                <h3>General Members</h3>
+                <div className="fee-tba">{EVENT.fees.general ?? 'To be announced'}</div>
                 <p className="text-muted text-sm">For all other eligible students.</p>
               </div>
             </div>
@@ -384,7 +384,10 @@ export default function Home() {
             <details>
               <summary>When does it start and what does it cost?</summary>
               <p>
-                Dates and fees will be announced to invited applicants. There will be one fee for IEEE members and one for general students.
+                {EVENT.dates?.display
+                  ? `${EVENT.dates.display} (online), with Phase 2 in-person dates to be announced soon.`
+                  : 'Dates will be announced to invited applicants.'}{' '}
+                The registration fee is {EVENT.fees.ieeeMember ?? 'TBA'} for IEEE Members and {EVENT.fees.general ?? 'TBA'} for General Members.
               </p>
             </details>
 
