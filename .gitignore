@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# private certificate data (contact details)
+/data/.private-sheet.json
+/data/certificate-ids.csv

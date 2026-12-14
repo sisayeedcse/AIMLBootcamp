@@ -33,8 +33,11 @@ const FAQ_ITEMS = [
   },
   {
     question: 'When does it start and what does it cost?',
-    answer:
-      'Dates and fees will be announced to invited applicants. There will be one fee for IEEE members and one for general students.',
+    answer: `${
+      EVENT.dates?.display
+        ? `${EVENT.dates.display} (online), with Phase 2 in-person dates to be announced soon.`
+        : 'Dates will be announced to invited applicants.'
+    } The registration fee is ${EVENT.fees.ieeeMember ?? 'TBA'} for IEEE Members and ${EVENT.fees.general ?? 'TBA'} for General Members.`,
   },
   {
     question: 'Will I get a certificate?',

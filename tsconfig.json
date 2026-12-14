@@ -21,6 +21,7 @@
     "paths": {
       "@/*": ["./src/*"],
       "@/config/*": ["./config/*"],
+      "@/data/*": ["./data/*"],
       "config/*": ["./config/*"]
     }
   },
@@ -34,3 +35,4 @@
   ],
   "exclude": ["node_modules"]
 }
+

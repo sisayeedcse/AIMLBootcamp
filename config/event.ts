@@ -61,8 +61,8 @@ export const EVENT: EventConfig = {
     display: 'Phase 1: 11 – 18 December 2026',
   },
   fees: {
-    ieeeMember: null,
-    general: null,
+    ieeeMember: '350 BDT',
+    general: '450 BDT',
   },
   seats: null,
   applicationDeadline: null,
